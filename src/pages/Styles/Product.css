@@ -1,0 +1,146 @@
+:root {
+  --primary: #1A1A1A;
+  --secondary: #5F6368; /* fixed typo */
+  --tertiary: #A5A5A5;
+  --neutral: #F7F7F7;
+}
+
+/* Container */
+.products-main-div {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  height: 100%;
+  width: 100%;
+  background: var(--neutral);
+}
+
+/* Grid */
+.products-div {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Card */
+.product-div {
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--neutral);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+  transition: all 0.25s ease;
+}
+
+.product-div:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+.dark .product-div{
+  background: #1e1e1e;
+}
+/* Image */
+.image-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.product-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-div:hover .product-image {
+  transform: scale(1.05);
+}
+
+/* Wishlist */
+.wishlist-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: #e74c3c; /* optional: you can make this a variable too */
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.wishlist-icon:hover {
+  transform: scale(1.2);
+}
+
+/* Info */
+.product-info {
+  padding: 12px;
+}
+
+.product-category {
+  font-size: 12px;
+  color: var(--tertiary);
+  text-transform: uppercase;
+}
+
+.product-title {
+  font-size: 16px;
+  margin: 6px 0;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+/* Rating */
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #f1c40f;
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+/* Price */
+.product-price {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 8px 0;
+  color: var(--primary);
+}
+
+/* Button */
+.add-btn {
+  width: 100%;
+  background: var(--primary);
+  color: var(--neutral);
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.add-btn:hover {
+  background: var(--secondary);
+}
+
+/* Loading */
+.loading-div {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.error-div{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.loader{
+  position: relative;
+  top: -200px;
+  color: var(--neutral);
+  background-color: var(--neutral);
+}

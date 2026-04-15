@@ -1,0 +1,161 @@
+.product-page {
+  background: var(--neutral);
+  padding: 40px 60px;
+  font-family: Arial, sans-serif;
+  color: var(--primary);
+}
+
+/* MAIN LAYOUT */
+.product-container {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+}
+
+/* LEFT */
+.product-images {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.main-image {
+  width: 100%;
+  object-fit: cover;
+  border: 2px solid var(--tertiary);
+  border-radius: 10px;
+}
+.thumbnail-row {
+  display: flex;
+  gap: 20px;
+}
+
+.thumbnail-row img {
+  width: 100%;
+  max-width: 48%;
+}
+
+/* RIGHT */
+.product-info h1 {
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.collection {
+  font-size: 12px;
+  color: var(--tertiary);
+}
+
+.price {
+  font-size: 18px;
+  margin: 10px 0;
+  color: var(--primary);
+}
+
+.description {
+  font-size: 14px;
+  color: var(--seondary);
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* SIZE */
+.sizes p {
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.size-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.size-buttons button {
+  padding: 8px 14px;
+  border: 1px solid var(--tertiary);
+  background: var(--neutral);
+  color: var(--primary);
+  cursor: pointer;
+}
+
+.size-buttons .active {
+  background: var(--primary);
+  color: var(--neutral);
+}
+
+/* BUTTONS */
+.add-cart {
+  width: 100%;
+  padding: 14px;
+  background: var(--primary);
+  color: var(--neutral);
+  border: none;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.wishlist {
+  width: 100%;
+  padding: 14px;
+  background: var(--tertiary);
+  color: var(--primary);
+  border: none;
+  cursor: pointer;
+}
+
+/* ACCORDION */
+.accordion {
+  margin-top: 20px;
+}
+
+.accordion-item {
+  padding: 12px 0;
+  border-top: 1px solid var(--tertiary);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* RELATED */
+.related {
+  margin-top: 80px;
+}
+
+.related-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.related-header span {
+  color: var(--seondary);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.card span {
+  font-size: 12px;
+  color: var(--seondary);
+}

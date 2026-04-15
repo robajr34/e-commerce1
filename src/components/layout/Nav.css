@@ -1,0 +1,92 @@
+header {
+    width: 100%;
+    height: 100px;
+    font-family: Poppins, 'sans-serif';
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo-span {
+    font-weight: 600;
+    padding: 0 25px;
+    font-size: 1.5rem;
+    color: var(--primary);
+}
+
+.navs {
+    display: flex;
+    gap: 15px;
+    cursor: pointer;
+}
+
+.search-div {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: #eee;
+    color: var(--primary);
+}
+
+.dark .search-bar {
+    background: #1e1e1e;
+}
+
+input {
+    padding: 10px 15px;
+    outline: none;
+    border: none;
+    background: transparent;
+    color: var(--primary);
+}
+
+.cart-profile-div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 10px;
+}
+
+.shopping-cart-btn, .profile-btn {
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.shopping-cart-btn span{
+    position: relative;
+}
+.shopping-cart-btn span::after{
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 100%;
+    padding: 1px;
+    background-color: var(--primary);
+}
+.shopping-cart-btn:hover, .profile-btn:hover {
+    color: var(--seondary);
+}
+
+.toggle-mode {
+    padding: 8px;
+    border-radius: 5px;
+    color: var(--neutral);
+    background-color: var(--primary);
+}
+
+.toggle-mode:hover {
+    box-shadow: 0 0 20px white;
+}

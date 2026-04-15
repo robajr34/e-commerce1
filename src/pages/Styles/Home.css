@@ -1,0 +1,51 @@
+.home{
+    width: 100%;
+    height: 100%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.couch-div{
+    width: 100%;
+    position: relative;
+    color: #fff;
+    background-color: aqua;
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    min-height: 500px;
+}
+.couch-div img{
+    width: 50%;
+    position: relative;
+    z-index: 1;
+}
+.over-flow-texts{
+   position: relative;
+   top: 30px;
+   width: 50%;
+   left: 40px;
+    gap: 35px;
+    display: flex;
+    flex-direction: column;    
+}
+.over-flow-texts h3{
+    color: var(--tertiary);
+    text-decoration: underline;
+}
+.over-flow-texts h1{
+    font-size: 42px;
+}
+.get-started{
+    padding: 20px;
+    width: 200px;
+    font-size: 20px;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+}
+.get-started:hover{
+   scale: 1.01;
+   box-shadow: 0 0 20px white ;
+}
